@@ -385,7 +385,7 @@ Below example for set_inst_override_by_type.
 Below example for the set_inst_override_by_name.  
 
 
-**Code**   
+* **Example**  
 
 Let's take an example of Global Override for better understanding.  
                                        
@@ -461,7 +461,7 @@ In the above example, we were doing global overring, we extend the class name se
  
 ![Untitled Diagram drawio (16)](https://user-images.githubusercontent.com/106074838/197989044-d1db0040-8886-45ae-95ba-3e2dcf1ef6e8.png)  
 
-In the above output, creating the factory we were using the create method and overriding the things by using the global override method. we declared 2 constraints, the 1st constraint is displayed in the 5 to 10 range and the 2nd constraint is only 9. If the override is correct it displays the 9. see the output last 3 iterations are displaying output as 9.    
+In the above output, creating the factory we were using the create method and overriding the things by using the global override method. we declared 2 constraints, the 1st constraint is displayed in the 5 to 10 range and the 2nd constraint is only 9. If the override is correct it displays the 9. see the last 3 iterations of output it displays the output as 9.    
 
 
 **GitHub lab code link**  https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_SiliconCrew/factory_method/override/global_ov/global_override_code.sv
