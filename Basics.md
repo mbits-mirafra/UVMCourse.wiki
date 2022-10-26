@@ -166,6 +166,50 @@ endmodule
 ![root](https://user-images.githubusercontent.com/110509375/198099363-f6f7f222-8f72-4f1f-b4f1-add5cfdeed4d.png)
 
 ### uvm_sequence  
-UVM sequence is a container that holds data items (uvm_sequence_items) which are sent to the driver via the sequencer
+UVM sequence is a container that holds data items (uvm_sequence_items) which are sent to the driver via the sequencer.
+
+**Code Snippet**  
+```
+`include "uvm_macros.svh"
+import uvm_pkg::*;
+
+class my_seq_item extends uvm_sequence_item;
+
+  rand bit [3:0] a;
+  constraint c {a>9;}
+
+  function new(string name = "my_seq_item");
+
+    super.new(name);
+
+  endfunction
+ 
+  function void display();
+
+    `uvm_info("Randomize", $sformatf("a = %0d",a),UVM_LOW)
+
+  endfunction
+
+endclass
+
+module tb;
+
+  my_seq_item s;
+  
+  initial begin
+
+    s=new();
+    repeat(3) begin
+
+      void'(s.randomize());
+      s.display();
+
+    end
+  end
+endmodule
+```
+**Output**  
+![seq](https://user-images.githubusercontent.com/110509375/198102028-a09a03f4-ee68-45f7-a5e3-b63458581d66.png)
+
  
  
