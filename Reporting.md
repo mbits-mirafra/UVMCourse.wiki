@@ -6,15 +6,14 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
 ## UVM Reporting arguments
 
-* uvm_severity  
-* uvm_verbosity  
-* uvm_action 
+1. uvm_severity  
+2. uvm_verbosity  
+3. uvm_action 
 
 
-![seve1](https://user-images.githubusercontent.com/110443214/197740738-4f4d1000-af6a-4fe6-8939-2e6ccf39a327.png)
+![seve](https://user-images.githubusercontent.com/110443214/197999239-b5911aa6-0ffa-4cd5-bdb5-35e43d284978.png)
 
-
-## UVM_severity   
+## 1.UVM_severity   
 
 1. uvm_severity indicates the importance of the message to be displayed.  
 2. Examples are info, warning, error and fatal.  
