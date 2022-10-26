@@ -214,7 +214,7 @@ The create() method of the wrapper class is used to create objects for the uvm_o
 
  
 
-In the above example, here trying to create a factory method by using the create method. we extend the class name is seq by using UVM inbuild library is uvm_sequence_item and after that initializing the Factory registration Macro. then we are declaring the constructor method inside that we mention the class name then    
+In the above example, here trying to create a factory method by using the create method. we extend the class name is seq by using UVM inbuild library is uvm_sequence_item and after that initializing the Factory registration Macro. then we are declaring the constructor method.
 s1 is the handle of the seq class we using this syntax to create the Factory method `handle_name= class_name::type_id::create("handle_name");` then class_handle.print using to printing the output.  
 
 
@@ -318,7 +318,7 @@ below code is without using create method
  **Github log code link**  https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_SiliconCrew/factory_method/new_method/factory_new_log.log
 
 
-In the above example, here trying to create a factory method by using the new method. we extend the class name is seq by using UVM inbuild library is uvm_sequence_item and after that initializing the Factory registration Macro. then we are declaring the constructor method inside that we mention the class name then  
+In the above example, here trying to create a factory method by using the new method. we extend the class name is seq by using UVM inbuild library is uvm_sequence_item and after that initializing the Factory registration Macro. then we are declaring the constructor method.  
 s1 is the handle of the seq class we use this syntax to create the Factory method handle_name= class_name::type_id::create("handle_name"); then class_handle.print using to printing the output. here we are using only a new method so we can't override the factory things, this is the main drawback of the new method.  
 
 * **output**  
