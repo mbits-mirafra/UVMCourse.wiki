@@ -11,7 +11,8 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 3. uvm_action 
 
 
-![seve](https://user-images.githubusercontent.com/110443214/197999239-b5911aa6-0ffa-4cd5-bdb5-35e43d284978.png)
+![sever](https://user-images.githubusercontent.com/110443214/198000314-6de5fb62-cd80-466e-8726-7fb37c117cfb.jpg)
+
 
 ## 1.UVM_severity   
 
