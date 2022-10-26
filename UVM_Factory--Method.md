@@ -32,7 +32,7 @@ Using a pre-defined factory macro both uvm_component and uvm_object must be regi
 
 
 ## Default constructor new()
-The constructors for uvm_object and uvm_components are a virtual methods that is they have a fixed template that needs to be followed.  
+The constructors for uvm_object and uvm_components are virtual methods that are they have a fixed template that needs to be followed.  
 
 **Constructor for uvm_component**  
 Two arguments are provided for the default constructor: name and parent.   
@@ -44,11 +44,11 @@ Two arguments are provided for the default constructor: name and parent.
 **Note**
 Any component whose parent is set to null becomes a child of uvm_top.  
  
-     class our_test extends uvm_test;   
+     class our_test extends uvm_component_name;   
     `uvm_component_utils(our_test)   
    
       // default constructor for test    
-      function new(string name = "our_test", uvm_component parent = null)   
+      function new(string name = "our_test", uvm_component_name parent)   
        super.new(name, parent);    
       endfunction    
      ...    
@@ -59,7 +59,7 @@ Any component whose parent is set to null becomes a child of uvm_top.
 
 In an object, we can only have one argument, unlike a component. 
  
-    class reg_seq extends uvm_sequence #(seq_item);
+    class reg_seq extends uvm_object_name ;
     `uvm_object_utils(reg_seq)
 
      // default constructor for sequence
@@ -81,88 +81,6 @@ The create() method of the wrapper class is used to create objects for the uvm_o
 **Syntax for object creation**   
 `handle_name = class_name :: type_id :: create("name")`  
 
-# uvm_factory  
-As the name says, uvm_factory is used to create components and objects. UVM Factory is also known as Factory registration. With the help of lightweight proxies, Object and component types are registered with the factory to the actual objects and components being created.   
-
-**Steps to follow to write class for uvm_object and  uvm_component**   
-1. Factory registration  
-2. Default constructor new()   
-3. Component and object creation   
-
-## Factory registration  
-Using a pre-defined factory macro both uvm_component and uvm_object must be registered with the factory.
-
-**Factory registration for uvm_component**  
-
-      class our_test extends uvm_test;    
-      // factory registration for test    
-      `uvm_component_utils(our_test)   
-       ...   
-       ...    
-      endclass       
-
-
-**Factory registration for uvm_object**  
-
-     class reg_seq extends uvm_sequence #(seq_item);   
-     // factory registration for sequence     
-     `uvm_object_utils(reg_seq)    
-      ...    
-      ...    
-     endclass     
-
-
-
-
-## Default constructor new()
-The constructors for uvm_object and uvm_components are a virtual methods that is they have a fixed template that needs to be followed.  
-
-**Constructor for uvm_component**  
-Two arguments are provided for the default constructor: name and parent.   
-1. The name denotes an instance name for an object.
-2. The parent denotes the handle to its parent. In the constructor, the parent argument is null and the actual parent can be provided while creating an 
-   object.
-3. All derived classes must call super.new() methods.  
-
-**Note**
-Any component whose parent is set to null becomes a child of uvm_top.  
- 
-     class our_test extends uvm_test;   
-    `uvm_component_utils(our_test)   
-   
-      // default constructor for test    
-      function new(string name = "our_test", uvm_component parent = null)   
-       super.new(name, parent);    
-      endfunction    
-     ...    
-     ...   
-    endclass     
-
-**Constructor for uvm_object**  
-
-In an object, we can only have one argument, unlike a component. 
- 
-    class reg_seq extends uvm_sequence #(seq_item);
-    `uvm_object_utils(reg_seq)
-
-     // default constructor for sequence
-     function new(string name = "reg_seq")
-      super.new(name);
-     endfunction
-     ...
-     ...  
-    endclass  
-
-## Component and object creation    
-The create() method of the wrapper class is used to create objects for the uvm_object and uvm_component classes.  
-1. Component instances and component hierarchy are created in the build phase.  
-2. uvm_object are created in run time, so create UVM objects in the run phase.   
-
-**Syntax for component creation**    
-`handle_name = class_name :: type_id :: create("name",parent)`    
-
-**Syntax for object creation**   
-`handle_name = class_name :: type_id :: create("name")`    
 
 * **Example**  
 
@@ -192,12 +110,12 @@ The create() method of the wrapper class is used to create objects for the uvm_o
        //Within initial
        initial 
            begin
-          //create an instance of seq using factory creat()
+          //create an instance of seq using factory create()
              s1= seq::type_id::create("s1");
-               //repeating 5 time using repeat
+               //repeating 5 times using repeat
                 repeat(5) 
                    begin
-                //usimg `uvm_info to displaying
+                //using `uvm_info to display
                    `uvm_info("INFO","factory is created by using create method",UVM_NONE);
                    void'(s1.randomize());
     
@@ -214,15 +132,17 @@ The create() method of the wrapper class is used to create objects for the uvm_o
 
  
 
-In the above example, here trying to create a factory method by using the create method. we extend the class name is seq by using UVM inbuild library is uvm_sequence_item and after that initializing the Factory registration Macro. then we are declaring the constructor method.
-s1 is the handle of the seq class we using this syntax to create the Factory method `handle_name= class_name::type_id::create("handle_name");` then class_handle.print using to printing the output.  
+In the above example, trying to create a factory method by using the create method. we extend the class name by seq by using UVM inbuild library uvm_sequence_item and after that initializing the Factory registration Macro. Then declaring the constructor method.
+s1 is the handle of the seq class. By using the following syntax, created the Factory method   
+`handle_name= class_name::type_id::create("handle_name");`  
+ then class_handle.print is used to print the output.  
 
 
 * **output snap**  
 
 ![Untitled Diagram drawio (14)](https://user-images.githubusercontent.com/106074838/197989843-d0450729-8b0d-4e45-b0ae-33b8a508e021.png)
 
-In the above output, we created a factory by using create method and it displayed some random values in 5 iterations.   
+In the above output, we created a factory using the create method and displayed some random values in 5 iterations.   
   
  
 
@@ -292,9 +212,9 @@ below code is without using create method
             begin
             //create an instance of seq using factory new()
        s1=new();
-              //repeating 5 time using repeat
+              //repeating 5 times using repeat
                 repeat(5)  begin
-                    //using `uvm_info to displaying
+                    //using `uvm_info to display
                     `uvm_info("B_INFO","1...factory is created by using create method",UVM_NONE);
       //        s1=seq::type_id::create("s1");  
                build ();
@@ -302,7 +222,7 @@ below code is without using create method
                     factory.set_type_override_by_type(seq::get_type(),extend_seq::get_type());
         
               repeat(5)  begin
-                  //usimg `uvm_info to displaying
+                  //using `uvm_info to display
                   `uvm_info("A_INFO","2...factory is created by using new method",UVM_NONE);
       //           s1=seq::type_id::create("s1");  
                  s1=new();
@@ -318,15 +238,17 @@ below code is without using create method
  **Github log code link**  https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_SiliconCrew/factory_method/new_method/factory_new_log.log
 
 
-In the above example, here trying to create a factory method by using the new method. we extend the class name is seq by using UVM inbuild library is uvm_sequence_item and after that initializing the Factory registration Macro. then we are declaring the constructor method.  
-s1 is the handle of the seq class we use this syntax to create the Factory method handle_name= class_name::type_id::create("handle_name"); then class_handle.print using to printing the output. here we are using only a new method so we can't override the factory things, this is the main drawback of the new method.  
+In the above example, here trying to create a factory method by using the new method. we extend the class name seq by using UVM inbuild library uvm_sequence_item and after that initializing the Factory registration Macro. then we declare the constructor method.  
+s1 is the handle of the seq class we use this syntax to create the Factory method   
+`handle_name= class_name::type_id::create("handle_name");`  
+ then class_handle.print using to print the output. Trying to over-riding the parent class with the child class but here we are using only a new method so we can't override the factory things, this is the main drawback of the new method.  
 
 * **output**  
 
 ![Untitled Diagram drawio (15)](https://user-images.githubusercontent.com/106074838/197989285-fffa159f-8784-4a6c-b45e-8f8d3bcec6b7.png)
 
 
-In the above output, creating the factory we were using the new method. we declared 2 constraints, the 1st constraint is displayed in the 5 to 10 range and the 2nd constraint is only 9. If the override is correct it displays the 9 but it not displaying the other numbers because we are using the new method.
+In the above output, creating the factory we were using the new method. we declared 2 constraints, the 1st constraint is declared in the parent class and the second constraint is declared in the child class i.e., the 5 to 10 range in constraint 1, and the 2nd constraint is only 9. If the override is possible then it constraint solver gives 9 but it is not the case here, the other numbers were also given as we used new method.
 
 ***
 
@@ -367,7 +289,7 @@ The below example shows the proper usage of set_type_override_by_name.
  **Code Snap**  
 
 ### 2. Instance Override  
-Instance override does override only specified positions in the uvm component hierarchy.  
+Instance override does override only specified components in the uvm Testbench hierarchy.  
 There are two methods of instance override.  
 **1.set_inst_override_by_type**    
 
