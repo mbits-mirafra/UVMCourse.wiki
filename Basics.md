@@ -166,7 +166,7 @@ endmodule
 ![root](https://user-images.githubusercontent.com/110509375/198099363-f6f7f222-8f72-4f1f-b4f1-add5cfdeed4d.png)
 
 ### uvm_sequence_item  
-he base class for user-defined sequence items and also the base class for the uvm_sequence class.  The uvm_sequence_item class provides the basic functionality for objects, both sequence items and sequences, to operate in the sequence mechanism.
+The base class for user-defined sequence items and also the base class for the uvm_sequence class.  The uvm_sequence_item class provides the basic functionality for objects, both sequence items and sequences, to operate in the sequence mechanism.
 
 **Code Snippet**  
 ```
