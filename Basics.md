@@ -8,7 +8,7 @@ The uvm_report_object provides an interface to the UVM reporting facility.  Thro
 ### uvm_component   
 The uvm_component class is the root base class for all UVM components.  Components are quasi-static objects that exist throughout simulation.  This allows them to establish structural hierarchy much like modules and program blocks.
 
-|Hierarchy | provides methods for searching and traversing the component hierarchy.|
+|Hierarchy | Description|
 |-- | --|
 |Phasing | defines a phased test flow that all components follow, with a group of standard phase methods and an API for custom phases and multiple independent phasing domains to mirror DUT behavior|
 |Configuration | provides methods for configuring component topology and other parameters ahead of and during component construction.|
