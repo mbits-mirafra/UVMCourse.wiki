@@ -128,4 +128,4 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
 **NOTE**
 
-The main difference between severities and its method is, in output, i.e in severities we'll get filename and line number without mention its macros, but in case of function we'll not get without using macros.   
+The main difference between severities and its method is, in output, i.e in severities we'll get filename and line number without mentioning its macros, but in case of function we'll not get without using macros.   
