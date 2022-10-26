@@ -207,10 +207,12 @@ The create() method of the wrapper class is used to create objects for the uvm_o
             endmodule   
 
 
-**Github lab code link**
+**Github lab code link** https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_SiliconCrew/factory_method/creat_method/factory_creation_code.sv
 
 
-**Github log code link** 
+**Github log code link** https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_SiliconCrew/factory_method/creat_method/factory_creation_log.log
+
+ 
 
 In the above example, here trying to create a factory method by using the create method. we extend the class name is seq by using UVM inbuild library is uvm_sequence_item and after that initializing the Factory registration Macro. then we are declaring the constructor method inside that we mention the class name then    
 s1 is the handle of the seq class we using this syntax to create the Factory method `handle_name= class_name::type_id::create("handle_name");` then class_handle.print using to printing the output.  
@@ -310,9 +312,10 @@ below code is without using create method
       endmodule
 
 
-**GitHub lab code link**  
+**GitHub lab code link** https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_SiliconCrew/factory_method/new_method/factory_new_code.sv  
 
- **Github log code link** 
+
+ **Github log code link**  https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_SiliconCrew/factory_method/new_method/factory_new_log.log
 
 
 In the above example, here trying to create a factory method by using the new method. we extend the class name is seq by using UVM inbuild library is uvm_sequence_item and after that initializing the Factory registration Macro. then we are declaring the constructor method inside that we mention the class name then  
@@ -460,9 +463,11 @@ In the above example, we were doing global overring, we extend the class name se
 
 In the above output, creating the factory we were using the create method and overriding the things by using the global override method. we declared 2 constraints, the 1st constraint is displayed in the 5 to 10 range and the 2nd constraint is only 9. If the override is correct it displays the 9. see the output last 3 iterations are displaying output as 9.    
 
-**GitHub lab code link**  
 
-**GitHub log code link** 
+**GitHub lab code link**  https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_SiliconCrew/factory_method/override/global_ov/global_override_code.sv
+ 
+
+**GitHub log code link** https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_SiliconCrew/factory_method/override/global_ov/global_override_log.log
 
                                                
  
