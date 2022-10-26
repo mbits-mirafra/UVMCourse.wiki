@@ -3,6 +3,7 @@
 The UVM library defines a set of base classes and utilities that facilitate the design of modular, scalable, reusable verification environments.
 ### uvm_object  
 All components and transactions derive from uvm_object, which defines an interface of core class-based operations: create, copy, compare, print, sprint, record, etc.  It also defines interfaces for instance identification (name, type name, unique id, etc.) and random seeding.
+
 **Code Snippet**  
 ```
 `include "uvm_macros.svh"
@@ -51,6 +52,7 @@ endmodule
 
 ### uvm_report_object  
 The uvm_report_object provides an interface to the UVM reporting facility.  Through this interface, components issue the various messages that occur during simulation.  Users can configure what actions are taken and what file(s) are output for individual messages from a particular component or for all messages from all components in the environment.  Defaults are applied where there is no explicit configuration.
+
 **Code Snippet**  
 
 ```
@@ -106,6 +108,7 @@ The uvm_component class is the root base class for all UVM components.  Componen
 |Factory | provides a convenience interface to the uvm_factory.  The factory is used to create new components and other objects based on type-wide and instance-specific configuration.|
 ### uvm_root  
 The uvm_root class is special uvm_component that serves as the top-level component for all UVM components, provides phasing control for all UVM components, and other global services.
+
 **Code Snippet**  
 ```
 `include "uvm_macros.svh"
