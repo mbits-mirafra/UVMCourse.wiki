@@ -155,17 +155,23 @@ Example1: In this example we use simple module with verbosity level include the 
 
           module top;
            initial begin:B1
-           `uvm_info("TOP", "verbosity level is uvm none i.e 0", UVM_NONE);//UVM_NONE is LOWER THEN UVM_DEFAULT IT IS PRINTED  
+           //UVM_NONE is LOWER THEN UVM_DEFAULT IT IS PRINTED
+           `uvm_info("TOP", "verbosity level is uvm none i.e 0", UVM_NONE);  
+             #5; 
+            //UVM_LOW is LOWER THEN UVM_DEFAULT IT IS PRINTED 
+           `uvm_info("TOP", "verbosity level is uvm low i.e 100", UVM_LOW);
+             #5; 
+            //UVM_MEDIUM is LOWER THEN UVM_DEFAULT IT IS PRINTED 
+           `uvm_info("TOP", "verbosity level is uvm medium i.e 200", UVM_MEDIUM);  
              #5;  
-           `uvm_info("TOP", "verbosity level is uvm low i.e 100", UVM_LOW);//UVM_LOW is LOWER THEN UVM_DEFAULT IT IS PRINTED  
+            //UVM_LOW is LOWER THEN UVM_DEFAULT IT IS PRINTED
+           `uvm_info("TOP", "verbosity level is uvm low i.e 100", UVM_LOW);  
+             #5; 
+            //UVM_LOW is LOWER THEN UVM_DEFAULT IT IS PRINTED  
+           `uvm_info("TOP", "verbosity level is uvm low i.e 100", UVM_LOW); 
              #5;  
-           `uvm_info("TOP", "verbosity level is uvm medium i.e 200", UVM_MEDIUM);//UVM_MEDIUM is LOWER THEN UVM_DEFAULT IT IS PRINTED  
-             #5;  
-           `uvm_info("TOP", "verbosity level is uvm low i.e 100", UVM_LOW);//UVM_LOW is LOWER THEN UVM_DEFAULT IT IS PRINTED  
-             #5;  
-           `uvm_info("TOP", "verbosity level is uvm low i.e 100", UVM_LOW);//UVM_LOW is LOWER THEN UVM_DEFAULT IT IS PRINTED  
-             #5;  
-           `uvm_info("TOP", "verbosity level is uvm none i.e 0", UVM_NONE);//UVM_NONE is LOWER THEN UVM_DEFAULT IT IS PRINTED  
+           //UVM_NONE is LOWER THEN UVM_DEFAULT IT IS PRINTED
+           `uvm_info("TOP", "verbosity level is uvm none i.e 0", UVM_NONE);  
             end:B1  
             endmodule      
 
@@ -196,17 +202,23 @@ Example2: In this example we use simple module with Verbosity values, include th
 
           module top;
            initial begin:B1
-           `uvm_info("TOP", "verbosity level is uvm none i.e 0", 0);//UVM_NONE is LOWER THEN UVM_DEFAULT IT IS PRINTED  
-             #5;  
-           `uvm_info("TOP", "verbosity level is uvm low i.e 100", 100);//UVM_LOW is LOWER THEN UVM_DEFAULT IT IS PRINTED  
-             #5;  
-           `uvm_info("TOP", "verbosity level is uvm medium i.e 200", 200);//UVM_MEDIUM is LOWER THEN UVM_DEFAULT IT IS PRINTED  
-             #5;  
-           `uvm_info("TOP", "verbosity level is uvm low i.e 100", 100);//UVM_LOW is LOWER THEN UVM_DEFAULT IT IS PRINTED  
-             #5;  
-           `uvm_info("TOP", "verbosity level is uvm low i.e 100", UVM_LOW);//UVM_LOW is LOWER THEN UVM_DEFAULT IT IS PRINTED  
-             #5;  
-           `uvm_info("TOP", "verbosity level is uvm none i.e 0", UVM_NONE);//UVM_NONE is LOWER THEN UVM_DEFAULT IT IS PRINTED  
+            //UVM_NONE is LOWER THEN UVM_DEFAULT IT IS PRINTED 
+           `uvm_info("TOP", "verbosity level is uvm none i.e 0", 0); 
+             #5; 
+            //UVM_LOW is LOWER THEN UVM_DEFAULT IT IS PRINTED   
+           `uvm_info("TOP", "verbosity level is uvm low i.e 100", 100);
+             #5; 
+            //UVM_MEDIUM is LOWER THEN UVM_DEFAULT IT IS PRINTED  
+           `uvm_info("TOP", "verbosity level is uvm medium i.e 200", 200); 
+             #5;
+            //UVM_LOW is LOWER THEN UVM_DEFAULT IT IS PRINTED    
+           `uvm_info("TOP", "verbosity level is uvm low i.e 100", 100);
+             #5;
+            //UVM_LOW is LOWER THEN UVM_DEFAULT IT IS PRINTED    
+           `uvm_info("TOP", "verbosity level is uvm low i.e 100", UVM_LOW);
+             #5;
+            //UVM_NONE is LOWER THEN UVM_DEFAULT IT IS PRINTED  
+           `uvm_info("TOP", "verbosity level is uvm none i.e 0", UVM_NONE);  
             end:B1  
             endmodule      
 
@@ -270,17 +282,23 @@ Example.3: To set the verbosity level of uvm_component and print the statements
        phase.raise_objection(this);
   
        #1;
-      `uvm_info("DRV", "verbosity level is uvm none i.e 0", UVM_NONE); //lowest then UVM_DEFAULT VERBOSITY will be printed
+       //The verbosite level lower then UVM_DEFAULT VERBOSITY will be printed
+      `uvm_info("DRV", "verbosity level is uvm none i.e 0", UVM_NONE); 
        #2;
-       `uvm_info("DRV", "verbosity level is uvm low i.e 100", UVM_LOW); //lowest then UVM_DEFAULT VERBOSITY will be printed
+       //The verbosite level lower then UVM_DEFAULT VERBOSITY will be printed
+       `uvm_info("DRV", "verbosity level is uvm low i.e 100", UVM_LOW); 
        #3;
-      `uvm_info("DRV", "verbosity level is uvm medium i.e 200", UVM_MEDIUM);  //lowest then or equal to  UVM_DEFAULT VERBOSITY will be printed
+       //The verbosite level lower then UVM_DEFAULT VERBOSITY will be printed
+      `uvm_info("DRV", "verbosity level is uvm medium i.e 200", UVM_MEDIUM);  
        #4;
-     `uvm_info("DRV", "verbosity level is uvm high i.e 300", UVM_HIGH); //higher the verbosity value  then UVM_DEFAULT VERBOSITY will not be printed
+      //higher the verbosity value  then that of  UVM_DEFAULT VERBOSITY will not be printed
+     `uvm_info("DRV", "verbosity level is uvm high i.e 300", UVM_HIGH);       
       #5;
-     `uvm_info("DRV", "verbosity level is uvm full i.e 400", UVM_FULL); //higher the verbosity value  then UVM_DEFAULT VERBOSITY will not be printed
+      //higher the verbosity value  then that of UVM_DEFAULT VERBOSITY will not be printed
+     `uvm_info("DRV", "verbosity level is uvm full i.e 400", UVM_FULL); 
       #6;
-      `uvm_info("DRV", "verbosity level is uvm  Debug i.e 500", UVM_DEBUG); //higher the verbosity value  then UVM_DEFAULT VERBOSITY will not be printed
+      //higher the verbosity value  then that of UVM_DEFAULT VERBOSITY will not be printed
+      `uvm_info("DRV", "verbosity level is uvm  Debug i.e 500", UVM_DEBUG); 
    
         //end of test sequence
        phase.drop_objection(this);
@@ -349,22 +367,26 @@ Example.4: To get the UVM Default verbosity level of uvm_component and print the
    
        //start of test sequence
        phase.raise_objection(this);
-  
-       $display("[%0t] \t Default verbosity level of uvm is %0d",$time,UVM_MEDIUM); //lowest then UVM_DEFAULT VERBOSITY will be printed
+       //The verbosite value lower then UVM_DEFAULT VERBOSITY will be printed
+       $display("[%0t] \t Default verbosity level of uvm is %0d",$time,UVM_MEDIUM); 
        #1;
-      `uvm_info("DRV", "verbosity level is uvm none i.e 100", UVM_NONE); //lowest then UVM_DEFAULT VERBOSITY will be printed
-       #3;
+       //The verbosite value lower then UVM_DEFAULT VERBOSITY will be printed
+      `uvm_info("DRV", "verbosity level is uvm none i.e 100", UVM_NONE); 
        #2;
-       `uvm_info("DRV", "verbosity level is uvm low i.e 200", UVM_LOW); //lowest then UVM_DEFAULT VERBOSITY will be printed
+       //The verbosite value lower then UVM_DEFAULT VERBOSITY will be printed
+       `uvm_info("DRV", "verbosity level is uvm low i.e 200", UVM_LOW); 
        #3;
-      `uvm_info("DRV", "verbosity level is uvm medium i.e 300", UVM_MEDIUM); //lowest then or equal to  UVM_DEFAULT VERBOSITY will be printed
+       //The verbosite value lower then UVM_DEFAULT VERBOSITY will be printed
+      `uvm_info("DRV", "verbosity level is uvm medium i.e 300", UVM_MEDIUM); 
        #4;
-     `uvm_info("DRV", "verbosity level is uvm high i.e 400", UVM_HIGH); //higher the verbosity value  then UVM_DEFAULT VERBOSITY will not be printed
-      #6;
+      //higher the verbosity value  then that of UVM_DEFAULT VERBOSITY will not be printed
+     `uvm_info("DRV", "verbosity level is uvm high i.e 400", UVM_HIGH); 
       #5;
-     `uvm_info("DRV", "verbosity level is uvm full i.e 500", UVM_FULL); //higher the verbosity value  then UVM_DEFAULT VERBOSITY will not be printed
+      //higher the verbosity value  then that of UVM_DEFAULT VERBOSITY will not be printed
+     `uvm_info("DRV", "verbosity level is uvm full i.e 500", UVM_FULL); 
       #6;
-      `uvm_info("DRV", "verbosity level is uvm debug i.e 600", UVM_DEBUG); //higher the verbosity value  then UVM_DEFAULT VERBOSITY will not be printed
+      //higher the verbosity value  then that of UVM_DEFAULT VERBOSITY will not be printed
+      `uvm_info("DRV", "verbosity level is uvm debug i.e 600", UVM_DEBUG); 
    
         //end of test sequence
        phase.drop_objection(this);
