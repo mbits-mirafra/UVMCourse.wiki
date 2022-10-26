@@ -211,5 +211,11 @@ endmodule
 **Output**  
 ![seq](https://user-images.githubusercontent.com/110509375/198102028-a09a03f4-ee68-45f7-a5e3-b63458581d66.png)
 
+### uvm_transaction  
+The uvm_transaction is the root base class for UVM transactions, which, unlike uvm_components, are transient in nature.  It extends uvm_object to include a timing and recording interface.
+
+**Code Snippet**  
+**Output**  
+
  
  
