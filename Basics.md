@@ -2,7 +2,7 @@
 ## Base Classes  
 The UVM library defines a set of base classes and utilities that facilitate the design of modular, scalable, reusable verification environments.
 ### uvm_object  
-All components and transactions derive from uvm_object, which defines an interface of core class-based operations: create, copy, compare, print, sprint, record, etc.  It also defines interfaces for instance identification (name, type name, unique id, etc.) and random seeding.
+All components and transactions derive from uvm_object, which defines an interface of core class-based operations: create, copy, compare, print, sprint, record, etc.  It also defines interfaces for instance identification (name, type name, unique id).
 
 **Code Snippet**  
 ```
