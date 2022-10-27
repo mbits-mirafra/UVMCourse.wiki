@@ -334,7 +334,7 @@ endmodule
 **Output**  
 ![sequence](https://user-images.githubusercontent.com/110509375/198206323-a1937fb6-3153-4a6f-867a-00955ab5d927.png)
 
-**GitHub Code Link:**https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/base_classes/seq/seq.sv
+**GitHub Code Link:** https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/base_classes/seq/seq.sv
 
 **GitHub log file link:** https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/base_classes/seq/seq_op.log
   
