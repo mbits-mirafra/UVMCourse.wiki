@@ -251,7 +251,7 @@ command:
 Example:  
 `env.set_report_verbosity_level(UVM_HIGH);`  
 
-Example.3:To set the verbosity level of uvm_component and print the statements.here in this code we not used any phases so the uvm_report is not generated.
+Example.3:To set the verbosity level  and print the statements.here in this code we not used any phases so the uvm_report is not generated.
  **code snippet:** 
    
              //Access the uvm macros
