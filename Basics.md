@@ -1,4 +1,4 @@
-## Introduction
+
 ## Base Classes  
 The UVM library defines a set of base classes and utilities that facilitate the design of modular, scalable, reusable verification environments.
 ### uvm_object  
