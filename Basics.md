@@ -435,13 +435,66 @@ Instead of using macros in the print() function we can explicitly write a do_pri
 Here, a new function do_print() is added to the code which overwrites the parent class function. 
 
 ```  
-function void do_print(uvm_printer printer);
+import uvm_pkg::*;
+`include "uvm_macros.svh"
 
-   super.do_print(printer);
-   printer.print_string("b",b);
-   printer.print_int("c",c,$bits(c));
+class example extends uvm_object;
 
-endfunction
+   string b;
+   bit [2:0]c;
+   `uvm_object_utils(example)
+
+   function new(string name="example");
+
+      super.new(name);
+      this.b="HELLO";
+      this.c=4;
+
+   endfunction
+
+   function void do_print(uvm_printer printer);
+
+      super.do_print(printer);
+      printer.print_string("b",b);
+      printer.print_int("c",c,$bits(c));
+
+   endfunction
+
+endclass
+
+**TB code:-**
+
+import uvm_pkg::*;
+`include "uvm_object_do_print.sv"
+`include "uvm_macros.svh"
+
+class test extends uvm_test;
+
+   `uvm_component_utils(test)
+
+   function new(string name="test", uvm_component parent=null);
+      
+      super.new(name,parent);
+
+   endfunction
+
+   function void build;
+
+      example Ex = example::type_id::create("Ex");
+      Ex.print();
+
+   endfunction
+
+endclass
+
+module uvm_object_do_print_tb;
+
+   initial begin
+     
+      run_test("test");
+
+   end
+endmodule
 ```
 
           Fig-11 do_print()   
@@ -484,6 +537,7 @@ Here, the test bench class remains same as the previous one(used for print() fun
 
 **GitHub Code Link:**   
 **GitHub Test Bench code link:** 
+**Github Logfile link:**   
 
 #### convert2string()  
 
@@ -492,16 +546,67 @@ This function returns a string instead of printing the contents in a predefined 
 **Code Snippet**  
 
 ```  
- function string convert2string();
+ import uvm_pkg::*;
+`include "uvm_macros.svh"
 
-    string s=" ";
-    $sformat(s,"b = %s",b);
-    $sformat(s,"c = %0h",c);
-    return s;
+class example extends uvm_object;
+   string b;
+   bit [2:0]c;
 
- endfunction
+   `uvm_object_utils(example)
+
+   function new(string name="example");
+
+      super.new(name);
+      this.b="HELLO";
+      this.c=4;
+
+   endfunction
+
+   function string convert2string();
+
+      string s=" ";
+      $sformat(s,"b = %s",b);
+      $sformat(s,"c = %0h",c);
+      return s;
+
+   endfunction
+
+endclass
+
+**TB code:-**
+
+import uvm_pkg::*;
+`include "uvm_object_conv2str.sv"
+`include "uvm_macros.svh"
+
+class test extends uvm_test;
+   `uvm_component_utils(test)
+
+   function new(string name="test", uvm_component parent=null);
+
+      super.new(name,parent);
+
+   endfunction
+
+   function void build;
+
+     example Ex = example::type_id::create("Ex");
+     `uvm_info(get_type_name(),$sformatf("Contents:%s",Ex.convert2string()),UVM_LOW)
+
+   endfunction
+
+endclass
+
+module uvm_object_conv2str_tb;
+
+   initial begin
+      run_test("test");
+   end
+
+endmodule
 ```
-          Fig-15 sprint()   
+          Fig-15 convert2string()   
 
 > Similar to sprint() function convert2string() is also called inside the test bench class.
 
@@ -511,7 +616,8 @@ This function returns a string instead of printing the contents in a predefined 
 
 
 **GitHub Code Link:**    
-**GitHub Test Bench code link:**   
+**GitHub Test Bench code link:** 
+**Github Logfile link:** 
 
 
 
