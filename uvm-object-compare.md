@@ -4,13 +4,15 @@
 Deep compares members of this data object with those of the object provided in the ~rhs~ (right-hand side) argument, returning 1 on a match, 0 othewise.
 The compare method is not virtual and should not be overloaded in derived classes. To compare the fields of a derived class, that class should override the <do_compare> method.
 The optional `comparer` argument specifies the comparison policy. It allows you to control some aspects of the comparison operation. It also stores the results of the comparison, such as field-by-field miscompare information and the total number of miscompares.
-If a compare policy is not provided, then the global `uvm_default_comparer` policy is used. 
+If a compare policy is not provided, then the global `uvm_default_comparer` policy is used.  
 
-function bit compare(uvm_object rhs, uvm_comparer comparer=null);
+function bit compare(uvm_object rhs, uvm_comparer comparer=null);  
 
-**Syntax**:
+**Syntax**:  
+`class_name object_1,object_2;`  
+`object_1.compare(object_2);`  
 
-**code snippet**:
+**code snippet**:  
 ```
 `include "uvm_macros.svh"
 import uvm_pkg::*;
@@ -90,11 +92,8 @@ Next we are doing copy of all the variables from obj_1 to obj_2 Then again we co
 
 ![compare](https://user-images.githubusercontent.com/110411714/198214382-cdbb88ec-c555-42a1-af33-edcfb0285a0e.png)
 
+                    Fig- : Output for uvm_object compare method.  
 
-![compare](https://user-images.githubusercontent.com/110411714/198212048-84b20963-8102-4e7f-bba9-86c4f223e3f6.png)
+**Github lab link**: https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/obj_compare/uvm_object_compare.sv  
 
-                    Fig- : Output for uvm_object compare method.
-
-**Github lab link**: https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/obj_compare/uvm_object_compare.sv
-
-**Github log_file link**: https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/obj_compare/compare.log
+**Github log_file link**: https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/obj_compare/compare.log  
