@@ -29,8 +29,9 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
     message - The message text.  
     VERBOSITY - the verbosity of the message. 
 
-    Calls uvm_report_info if VERBOSITY is lower than the configured verbosity of the associated reporter.  
+    Here VERBOSITY can be UVM_NONE, UVM_LOW, UVM_HIGH, UVM_MEDIUM, UVM_FULL, UVM_DEBUG.
 
+ 
 * **`uvm_warning**  
 
     Syntax: `uvm_warning(ID, message);  
