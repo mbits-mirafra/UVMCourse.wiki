@@ -88,6 +88,9 @@ endmodule:top
 In the below Fig- , we are doing comparision between two objects of same class i.e., obj_1 and obj_2. There are two rand variables **a** and **b** after randomization we are comparing all the variables in both the objects if any one of the variable was not matched then the simulator gives an **info_message** as Mismatched.  
 Next we are doing copy of all the variables from obj_1 to obj_2 Then again we compare both the objects.  
 
+![compare](https://user-images.githubusercontent.com/110411714/198214382-cdbb88ec-c555-42a1-af33-edcfb0285a0e.png)
+
+
 ![compare](https://user-images.githubusercontent.com/110411714/198212048-84b20963-8102-4e7f-bba9-86c4f223e3f6.png)
 
                     Fig- : Output for uvm_object compare method.
