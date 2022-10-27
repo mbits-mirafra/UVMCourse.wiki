@@ -123,11 +123,13 @@ The create() method of the wrapper class is used to create objects for the uvm_o
                 s1.print();
                end  
               end  
-            endmodule  
-
+            endmodule 
   
-
-            Example.1 - Factory registration
+  
+  
+              
+                                                     
+     ` Example.1 - Factory registration`
 
 **Github lab code link** https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_SiliconCrew/factory_method/creat_method/factory_creation_code.sv
 
@@ -232,10 +234,11 @@ Example for object creation using new constructor
                build();       
             end
         end
-      endmodule
+      endmodule   
 
 
-                      Example.2 - Component creation using new constructor
+ `Example.2 - Component creation using new constructor`
+
 
 **GitHub lab code link** https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_SiliconCrew/factory_method/new_method/factory_new_code.sv  
 
@@ -374,9 +377,12 @@ Let's take an example of Global Override for better understanding.
                   s1.print();
                 end
       end
-      endmodule
+      endmodule    
 
-             Example.3 - Global Over-riding by using factory registration  
+
+`Example.3 - Global Over-riding by using factory registration `
+
+
 
 In the above example, we were doing global overring, we extend the class name seq by using UVM inbuild library is uvm_sequence_item and after that initialized the Factory registration Macro and in this class, we wrote constraint its range from 5 to 10 values. another class name is extend_seq is extends from the seq, In this class, we wrote constraint a=9 if factory override is done it gives the output as 9.  this is done by using their global overriding and we followed syntax is `factory.set_type_override_by_type(seq::get_type(),extend_seq::get_type());`  
 
