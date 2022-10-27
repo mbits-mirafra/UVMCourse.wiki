@@ -424,6 +424,7 @@ endmodule
 
 **GitHub Code Link:**  
 **GitHub Test Bench code link:**   
+**GitHub logfile Link:**
   
 
 #### do_print()   
@@ -513,6 +514,7 @@ And the test bench class remains same as the previous one(used for print() funct
 
 **GitHub Code Link:**    
 **GitHub Test Bench code link:**   
+**GitHub logfile Link:**    
 
 
 #### sprint()  
