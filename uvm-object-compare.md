@@ -92,4 +92,6 @@ Next we are doing copy of all the variables from obj_1 to obj_2 Then again we co
 
                     Fig- : Output for uvm_object compare method.
 
-Github
+**Github lab link**: https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/obj_compare/uvm_object_compare.sv
+
+**Github log_file link**: https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/obj_compare/compare.log
