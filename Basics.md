@@ -439,6 +439,7 @@ Here, the test bench class remains same as the previous one(used for print() fun
 
 **GitHub Code Link:**   
 **GitHub Test Bench code link:** 
+**Github Logfile link:**   
 
 #### convert2string()  
 
@@ -447,14 +448,65 @@ This function returns a string instead of printing the contents in a predefined 
 **Code Snippet**  
 
 ```  
- function string convert2string();
+ import uvm_pkg::*;
+`include "uvm_macros.svh"
 
-    string s=" ";
-    $sformat(s,"b = %s",b);
-    $sformat(s,"c = %0h",c);
-    return s;
+class example extends uvm_object;
+   string b;
+   bit [2:0]c;
 
- endfunction
+   `uvm_object_utils(example)
+
+   function new(string name="example");
+
+      super.new(name);
+      this.b="HELLO";
+      this.c=4;
+
+   endfunction
+
+   function string convert2string();
+
+      string s=" ";
+      $sformat(s,"b = %s",b);
+      $sformat(s,"c = %0h",c);
+      return s;
+
+   endfunction
+
+endclass
+
+**TB code:-**
+
+import uvm_pkg::*;
+`include "uvm_object_conv2str.sv"
+`include "uvm_macros.svh"
+
+class test extends uvm_test;
+   `uvm_component_utils(test)
+
+   function new(string name="test", uvm_component parent=null);
+
+      super.new(name,parent);
+
+   endfunction
+
+   function void build;
+
+     example Ex = example::type_id::create("Ex");
+     `uvm_info(get_type_name(),$sformatf("Contents:%s",Ex.convert2string()),UVM_LOW)
+
+   endfunction
+
+endclass
+
+module uvm_object_conv2str_tb;
+
+   initial begin
+      run_test("test");
+   end
+
+endmodule
 ```
           Fig-15 sprint()   
 
@@ -466,7 +518,8 @@ This function returns a string instead of printing the contents in a predefined 
 
 
 **GitHub Code Link:**    
-**GitHub Test Bench code link:**   
+**GitHub Test Bench code link:** 
+**Github Logfile link:**  
 
 
 
