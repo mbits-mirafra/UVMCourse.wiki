@@ -144,7 +144,7 @@ In UVM there are multiple levels of verbosity. such as UVM_NONE, UVM_LOW, UVM_ME
 
                                   Table1: UVM VERBOSITY LEVEL
                        
-Example1: In this example we use simple module with verbosity level include the uvm macros and importing uvm_pkg i.e all uvm class.  
+Example1: In this example we use simple module with verbosity level including the uvm macros and importing uvm_pkg i.e all uvm class.  
 
 **code snippet:**
 
@@ -185,13 +185,13 @@ Here in the below figure shows the output for the different verbosity level
 
 
 
-Github lab link
+**Github lab link:**
 
-Github Output link
+**Github Output link:**
 
 -----
 
-Example2: In this example we use simple module with Verbosity values, include the uvm macros and importing uvm_pkg i.e all uvm class.  
+Example2: In this example we use simple module with Verbosity values, including the uvm macros and importing uvm_pkg i.e all uvm class.  
 
 **code snippet:**
 
@@ -232,9 +232,9 @@ Here, in this figure we know that we can also pass the default verbosity level v
 
 
 
-Github lab link
+**Github lab link:**
 
-Github Output link
+**Github Output link:**
 
 -----
 
@@ -251,7 +251,7 @@ command:
 Example:  
 `env.set_report_verbosity_level(UVM_HIGH);`  
 
-Example.3:To set the verbosity level  and print the statements.here in this code we not used any phases so the uvm_report is not generated.
+Example.3:To set the verbosity level  and print the statements. 
  **code snippet:** 
    
              //Access the uvm macros
@@ -327,7 +327,7 @@ Example.3:To set the verbosity level  and print the statements.here in this code
 
 **output:**  
 
-Here in the given below figure shows the output for setting the versobite level. The verbosite level is set by using set_report_verbosity_level(UVM_DEBUG). so that all verbosite level are displayed. the verbosity level is only used for `uvm_info severity.  
+Here in the given below figure shows the output for setting the versobity level. The verbosity level is set by using set_report_verbosity_level(UVM_DEBUG). so that all verbosity level are displayed. the verbosity level is only used for `uvm_info severity.  
 
 ![example7](https://user-images.githubusercontent.com/110412474/198115928-d0bf0a51-3101-4c2c-9357-8a73341aac9a.JPG)
        
@@ -414,9 +414,9 @@ Here, in the below figure shows the output for verbosity level where we set the 
 
                                        Fig.4: Shows the output for setting the verbosity level
 
-Github lab code link:
+**Github lab code link:**
 
-Github output link:
+**Github output link:**
 
 --------
 To Know the default value of the UVM_verbosity_level we use the below command   
@@ -502,12 +502,10 @@ Here, in the below figure shows the output for default verbosity level of uvm. i
 
                                       Fig.5: Shows the output for getting the default verbosity level
 
-Github lab code link:
+**Github lab code link:**
 
-Github output link:
-
---------
-
+**Github output link:**
 
 --------
+
 
