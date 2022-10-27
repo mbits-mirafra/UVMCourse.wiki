@@ -166,7 +166,7 @@ module tb();
    initial begin
 
       cp= new("cp",null);
-      uvm_top.display();
+      cp.display();
 
    end
 
