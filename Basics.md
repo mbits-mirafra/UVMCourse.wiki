@@ -260,7 +260,7 @@ endmodule
 **Output**  
 ![transaction](https://user-images.githubusercontent.com/110509375/198114307-ec59fbff-df2b-4904-9ac8-8295155e1f51.png)
   
-## UVM Object print
+## UVM Object 
 UVM Object is basically a class in which functions to print, copy and compare objects of the same class are defined.  
 So, it is important to import _uvm_object_ class and also extend from this class to use these methods in our test bench configuration.  
 
