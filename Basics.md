@@ -521,6 +521,62 @@ It returns the formatted content in string format. And this function is called i
 
 **Code Snippet**  
 
+```
+import uvm_pkg::*;
+`include "uvm_macros.svh"
+
+class example extends uvm_object;
+   int a[3];
+   string b;
+   bit [2:0]c;
+
+   `uvm_object_utils_begin(example)
+   `uvm_field_sarray_int(a, UVM_DEFAULT)
+   `uvm_field_string(b, UVM_DEFAULT)
+   `uvm_field_int(c, UVM_DEFAULT)
+   `uvm_object_utils_end
+
+
+
+   function new(string name="example");
+      super.new(name);
+      this.a={1,2,3};
+      this.b="HELLO";
+      this.c=4;
+
+   endfunction
+endclass
+
+**TB code:-**
+
+import uvm_pkg::*;
+`include "uvm_object_print.sv"
+`include "uvm_macros.svh"
+
+class test extends uvm_test;
+   `uvm_component_utils(test)
+
+   function new(string name="test", uvm_component parent=null);
+
+      super.new(name,parent);
+
+   endfunction
+
+   function void build;
+
+      example Ex = example::type_id::create("Ex");
+      `uvm_info(get_type_name(),$sformatf("Contents:%s",Ex.sprint()),UVM_LOW);
+
+   endfunction
+endclass
+
+module uvm_object_sprint_tb;
+   initial begin
+      run_test("test");
+   end
+endmodule
+```
+
 Here, the test bench class remains same as the previous one(used for print() function) and instead of print() a macro is used in which sprint() is called.
 
 ```  
