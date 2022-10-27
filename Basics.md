@@ -60,7 +60,7 @@ endmodule
 
           Fig-2 Output of UVM_object
 **GitHub Code Link:**    https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/base_classes/obj_class/obj_ut/obj_ut.sv  
-**GitHub Test Bench code link:**  https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/base_classes/obj_class/obj_ut/obj_ut.sv  
+**GitHub log file link:**  https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/base_classes/obj_class/obj_ut/obj_ut.sv  
 
 
 ### UVM_report_object  
@@ -114,7 +114,7 @@ endmodule
 
 
 **GitHub Code Link:**  https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/base_classes/obj_class/obj_rep/obj_rep.sv    
-**GitHub Test Bench code link:**  https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/base_classes/obj_class/obj_rep/obj_rep_op.log  
+**GitHub log file link:**  https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/base_classes/obj_class/obj_rep/obj_rep_op.log  
 
 ### UVM_component   
 The uvm_component class is the root base class for all UVM components.  Components are quasi-static objects that exist throughout simulation.  This allows them to establish structural hierarchy much like modules and program blocks.
@@ -180,7 +180,7 @@ endmodule
 
 **GitHub Code Link:** https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/base_classes/root_class/root.sv 
 
-**GitHub Test Bench code link:**    
+**GitHub log file link:**    
     
 
 ### UVM_transaction  
@@ -233,7 +233,7 @@ endmodule
 
 
 **GitHub Code Link:**  https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/base_classes/transcation/tran.sv    
-**GitHub Test Bench code link:**   https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/base_classes/transcation/tran_op.log
+**GitHub log file link:**   https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/base_classes/transcation/tran_op.log
 
 
 ### UVM_sequence_item  
@@ -287,7 +287,7 @@ endmodule
 
 
 **GitHub Code Link:**  https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/base_classes/seq_item/seq.sv    
-**GitHub Test Bench code link:** https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/base_classes/seq_item/seq_op.log    
+**GitHub log file link:** https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/base_classes/seq_item/seq_op.log    
 
 ### UVM_sequence  
 UVM sequence is a container that holds data items (uvm_sequence_items) which are sent to the driver via the sequencer.  
@@ -336,7 +336,7 @@ endmodule
 
 **GitHub Code Link:**https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/base_classes/seq/seq.sv
 
-**GitHub Test Bench code link:** https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/base_classes/seq/seq_op.log
+**GitHub log file link:** https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/base_classes/seq/seq_op.log
   
 ## UVM Object 
 UVM Object is basically a class in which functions to print, copy and compare objects of the same class are defined.  
