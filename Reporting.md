@@ -77,6 +77,9 @@ The below figure shows the output of uvm_severity code. We can observe that, the
 
 ![sev](https://user-images.githubusercontent.com/110443214/197731385-fc47e604-5205-4f49-9481-279cc79e2afc.png)  
 
+                                      Figure.3. Output analyzation
+
+
 **Note:** In place of ID, we can use get_full_name(), get_type_name(), get_name(). These are built in methods.
 
 **Code**
@@ -90,7 +93,7 @@ The below figure shows the output of uvm_severity code. We can observe that, the
 
 ![get1](https://user-images.githubusercontent.com/110443214/197986502-be8b80dd-84ca-4b9d-ad14-5c19c4481651.png)
 
-                                      Figure.3. Using other method for ID 
+                                      Figure.4. Using other method for ID 
 
 
 * In the above code snippet, we can observe that we've used TEST as first severity ID, where we'll get that ID name in output.  
@@ -130,7 +133,7 @@ The below figure shows the output of uvm_severity method code. We can observe th
 
 ![sev1](https://user-images.githubusercontent.com/110443214/197986590-1d3b2e3a-51b4-4045-b9c1-2c3d0398f9e1.png)
 
-                                      Figure.4. UVM severity method output
+                                      Figure.5. UVM severity method output
 
 
 * In the above code snippet, observe that in first method, we didn't use file and line, so in the output there is no filename and line number.  
