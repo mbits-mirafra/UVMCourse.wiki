@@ -182,7 +182,7 @@ endmodule
 **GitHub Test Bench code link:**    
     
 
-### uvm_transaction  
+### UVM_transaction  
 The uvm_transaction is the root base class for UVM transactions, which, unlike uvm_components, are transient in nature.  It extends uvm_object to include a timing and recording interface.
 
 **Code Snippet**  
@@ -192,48 +192,51 @@ import uvm_pkg::*;
 
 class my_tran extends uvm_transaction;
 
-  randc bit [3:0] a;
-  constraint c {a>9;}
+   randc bit [3:0] a;
+   constraint c {a>9;}
 
-  function new(string name = "my_seq_item");
+   function new(string name = "my_seq_item");
 
-    super.new(name);
+      super.new(name);
 
-  endfunction
+   endfunction
  
-  task display();
+   task display();
 
-   #1 `uvm_info("Randomize", $sformatf("[%0t]a = %0d",$time,a),UVM_LOW)
+      #1 `uvm_info("Randomize", $sformatf("[%0t]a = %0d",$time,a),UVM_LOW)
 
- endtask
+   endtask
 
 endclass
 
 module tb;
 
-  my_tran t;
+   my_tran t;
   
-  initial begin
+   initial begin
 
-    t=new();
-    repeat(3) begin
+      t=new();
+      repeat(3) begin
 
-      void'(t.randomize());
-      t.display();
+         void'(t.randomize());
+         t.display();
 
-    end
-  end
+      end
+   end
 endmodule
 ```
 **Output**  
 ![transaction](https://user-images.githubusercontent.com/110509375/198114307-ec59fbff-df2b-4904-9ac8-8295155e1f51.png)  
+
+          Fig-5  Output of UVM_transaction  
 
 
 **GitHub Code Link:**      
 **GitHub Test Bench code link:**   
 
 
-### uvm_sequence_item  
+### UVM_sequence_item  
+
 The base class for user-defined sequence items and also the base class for the uvm_sequence class.  The uvm_sequence_item class provides the basic functionality for objects, both sequence items and sequences, to operate in the sequence mechanism.
 
 **Code Snippet**  
@@ -243,47 +246,49 @@ import uvm_pkg::*;
 
 class my_seq_item extends uvm_sequence_item;
 
-  rand bit [3:0] a;
-  constraint c {a>9;}
+   rand bit [3:0] a;
+   constraint c {a>9;}
 
-  function new(string name = "my_seq_item");
+   function new(string name = "my_seq_item");
 
-    super.new(name);
+      super.new(name);
 
-  endfunction
+   endfunction
  
-  function void display();
+   function void display();
 
-    `uvm_info("Randomize", $sformatf("a = %0d",a),UVM_LOW)
+     `uvm_info("Randomize", $sformatf("a = %0d",a),UVM_LOW)
 
-  endfunction
+   endfunction
 
 endclass
 
 module tb;
 
-  my_seq_item s;
+   my_seq_item s;
   
-  initial begin
+   initial begin
 
-    s=new();
-    repeat(3) begin
+      s=new();
+      repeat(3) begin
 
-      void'(s.randomize());
-      s.display();
+         void'(s.randomize());
+         s.display();
 
-    end
-  end
+      end
+   end
 endmodule
 ```
 **Output**  
 ![seq](https://user-images.githubusercontent.com/110509375/198102028-a09a03f4-ee68-45f7-a5e3-b63458581d66.png)  
 
+          Fig-6 Output of UVM_sequence_item
+
 
 **GitHub Code Link:**      
 **GitHub Test Bench code link:**     
 
-### uvm_sequence  
+### UVM_sequence  
 UVM sequence is a container that holds data items (uvm_sequence_items) which are sent to the driver via the sequencer.  
  
   
@@ -291,7 +296,9 @@ UVM sequence is a container that holds data items (uvm_sequence_items) which are
 UVM Object is basically a class in which functions to print, copy and compare objects of the same class are defined.  
 So, it is important to import _uvm_object_ class and also extend from this class to use these methods in our test bench configuration.  
 
-![UVM Object (1)](https://user-images.githubusercontent.com/113417505/197861832-1da8110a-8896-4f65-998c-ba13c40be0ee.png)  
+![UVM Object (1)](https://user-images.githubusercontent.com/113417505/197861832-1da8110a-8896-4f65-998c-ba13c40be0ee.png) 
+
+          Fig- 
 
 ### UVM Object Print
 
