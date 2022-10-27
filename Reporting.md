@@ -13,6 +13,8 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
 ![sever](https://user-images.githubusercontent.com/110443214/198000314-6de5fb62-cd80-466e-8726-7fb37c117cfb.jpg)
 
+                                      Figure.1. UVM reporting 
+
 
 ## 1.UVM_severity   
 
@@ -66,7 +68,11 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
 **Output**
 
+The below figure shows the output of uvm_severity code. We can observe that, there is two information severity statements we're getting from package. So here it count even the info getting from package.
+
 ![severity4](https://user-images.githubusercontent.com/110443214/197713151-3f824243-2e3b-464e-a839-0288f34165f9.png)  
+
+                                      Figure.2. Output of UVM severity 
 
 
 ![sev](https://user-images.githubusercontent.com/110443214/197731385-fc47e604-5205-4f49-9481-279cc79e2afc.png)  
@@ -83,6 +89,8 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 **Output**
 
 ![get1](https://user-images.githubusercontent.com/110443214/197986502-be8b80dd-84ca-4b9d-ad14-5c19c4481651.png)
+
+                                      Figure.3. Using other method for ID 
 
 
 * In the above code snippet, we can observe that we've used TEST as first severity ID, where we'll get that ID name in output.  
@@ -118,7 +126,11 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
 **Output**  
 
+The below figure shows the output of uvm_severity method code. We can observe that, there is two information severity statements we're getting from package. So here it count even the info getting from package.
+
 ![sev1](https://user-images.githubusercontent.com/110443214/197986590-1d3b2e3a-51b4-4045-b9c1-2c3d0398f9e1.png)
+
+                                      Figure.4. UVM severity method output
 
 
 * In the above code snippet, observe that in first method, we didn't use file and line, so in the output there is no filename and line number.  
