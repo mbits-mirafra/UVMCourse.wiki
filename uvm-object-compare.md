@@ -1,5 +1,6 @@
 # uvm object compare  
 
+## compare()
 `uvm_object` is a base_class which have many common functions like **print**,**copy** and **compare** in it. These functions are available to all the child classes of uvm_object base_class.  
 Deep compares members of this data object with those of the object provided in the **rhs** (right-hand side) argument, returning 1 on a match, 0 othewise.  
 The compare method is not virtual and should not be overloaded in derived classes.  
@@ -100,7 +101,7 @@ Next we are doing copy of all the variables from obj_1 to obj_2 Then again we co
 
 **Github log_file link**: https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/basics/obj_compare/compare.log  
 
-# do_compare  
+## do_compare()  
 
 The `do_compare` method is the virtual user-definable hook called by the `compare` method. A derived class should override this method to include its fields in a compare operation. It should return 1 if the comparison succeeds, 0 otherwise.  
 To compare the fields of a derived class, that class should override the `do_compare` method.  
