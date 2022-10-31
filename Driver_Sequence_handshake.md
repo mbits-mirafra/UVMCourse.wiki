@@ -19,11 +19,12 @@ Based on the varieties of methods available with sequence and driver, they are t
 
 The below Fig.1 & fig.2 show the Transaction Exchange flow between the component Having said that, sending a transaction/sequence_item from a Sequencer to a Driver is a 4 step process which is discussed below.
 
-![Untitled Diagram (14)](https://user-images.githubusercontent.com/110412474/198510670-7911c416-19b7-48d4-9507-6929de4a9de3.jpg)
+![Untitled Diagram (16)](https://user-images.githubusercontent.com/110412474/198997173-d28f6ae8-8814-4461-af5a-f1f29bee1afc.jpg)
                                               
                                                      Fig.1:Transaction Exchange between Driver Sequencer
 
-![Untitled Diagram (13)](https://user-images.githubusercontent.com/110412474/198509303-ac036ce2-46ac-463b-9fb4-2dda6231b7aa.jpg)
+![Untitled Diagram (15)](https://user-images.githubusercontent.com/110412474/198997369-8280d2d3-fdc9-47a7-a483-8ea7b8cdb7b2.jpg)
+
  
                                              Fig.2: Flow of Transactions between Sequencer,Driver and DUT.
 
@@ -55,4 +56,6 @@ The below Fig.1 & fig.2 show the Transaction Exchange flow between the component
 * when multiple sequences try to access a single driver, the sequencer that is executing the sequences, schedules them in certain order called as Arbitration based on the sequence priority. Based on that the sequencer can grant driver access to the certain sequences.
 
 ## 2.  Using get and put methods in driver
+
+![Copy of Untitled Diagram (2)](https://user-images.githubusercontent.com/110412474/198997592-71e1b4b4-c4ad-4ad0-992e-614b82c3771b.jpg)
 
