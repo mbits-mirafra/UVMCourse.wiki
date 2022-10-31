@@ -38,7 +38,7 @@ The below Fig.1 & fig.2 show the Transaction Exchange flow between the component
 3. Randomizing the transaction OR randomizing the transaction with in-line constraints. Now the transaction is ready to be used by the Driver.
 
 4. Calling “finish_item(<transaction_item_handle>)“. This call which is blocking in nature waits till Driver transfer the protocol related transaction 
-   data.
+   data after getting the rsp from the driver the finish_item unblocks and go to start next_item.
 
 * These are the operational steps from a Sequence which we want to execute using a Sequencer that is connected to a Driver inside an **Agent** component. Whole of this process is shown in the Figure 1 & Figure 2 above.
 
