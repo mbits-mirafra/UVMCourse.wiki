@@ -10,17 +10,79 @@ Run-phase is the phase that attains after the start of simulation and this is wh
 ![run phase](https://user-images.githubusercontent.com/110509375/199417988-355f9f8d-07e5-45d8-bfdd-9d147058cc03.png)  
 
 **pre_reset_phase**  
+
+```
+  task pre_reset_phase(uvm_phase phase);
+   
+    `uvm_info(get_full_name(), {" Inside pre_reset__phase ", get_full_name()}, UVM_LOW);
+ 
+  endtask:pre_reset_phase  
+```
+
 **reset_phase**  
+
+```
+ task reset_phase(uvm_phase phase);
+
+    `uvm_info(get_full_name(), {" Inside reset__phase ", get_full_name()}, UVM_LOW);
+     
+  endtask:reset_phase
+```
+
 **post_reset_phase**  
+
+```
+ task  post_reset_phase(uvm_phase phase);
+
+    `uvm_info(get_full_name(), {" Inside post_reset__phase ", get_full_name()}, UVM_LOW);
+   
+  endtask: post_reset_phase
+```
 **pre_configure_phase**  
+
+```
+
+```
 **configure_phase**  
+
+```
+
+```
 **post_configure_phase**  
+
+```
+
+```
 **pre_main_phase**  
+
+```
+
+```
 **main_phase**  
+
+```
+
+```
 **post_main_phase**  
+
+```
+
+```
 **pre_shutdown_phase**  
+
+```
+
+```
 **shutdown_phase**  
+
+```
+
+```
 **post_shutdown_phase**   
+
+```
+
+```
 
 **GitHub Code link:**   
 
