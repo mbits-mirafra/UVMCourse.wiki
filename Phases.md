@@ -136,4 +136,7 @@ task  pre_shut_down_phase(uvm_phase phase);
 
 **GitHub Code link:**   https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/phases/run_phases/run_phases.sv  
 
-**GitHub log file:** https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/phases/run_phases/run_phases.log
+**GitHub log file:** https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/phases/run_phases/run_phases.log  
+ 
+>**Note:** We can also write a task _run_phase_ instead of writing all the methods mentioned above. In that case, all the pre-defined methods are called by default and executed in the background. 
+ 
