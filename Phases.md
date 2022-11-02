@@ -9,6 +9,8 @@ Run-phase is the phase that attains after the start of simulation and this is wh
 
 ![run phase](https://user-images.githubusercontent.com/110509375/199417988-355f9f8d-07e5-45d8-bfdd-9d147058cc03.png)  
 
+>Note: The codes written below are just for the purpose of understanding if the pre-defined methods can be overwritten and are executed automatically by _run_test_. 
+
 **pre_reset_phase:**  
 
 >It takes care of activities to be processed before reset.  
