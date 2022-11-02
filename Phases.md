@@ -9,7 +9,7 @@ Run-phase is the phase that attains after the start of simulation and this is wh
 
 ![run phase](https://user-images.githubusercontent.com/110509375/199417988-355f9f8d-07e5-45d8-bfdd-9d147058cc03.png)  
 
-**pre_reset_phase**  
+**pre_reset_phase:**  
 
 It takes care of activities to be processed before reset  
 
@@ -21,7 +21,7 @@ It takes care of activities to be processed before reset
   endtask:pre_reset_phase  
 ```
 
-**reset_phase**  
+**reset_phase:**  
 
 ```
  task reset_phase(uvm_phase phase);
@@ -31,7 +31,7 @@ It takes care of activities to be processed before reset
   endtask:reset_phase
 ```
 
-**post_reset_phase**  
+**post_reset_phase:**  
 
 It process activities that are required to be done immediately after reset.
 
@@ -42,7 +42,7 @@ It process activities that are required to be done immediately after reset.
    
   endtask: post_reset_phase
 ```
-**pre_configure_phase**  
+**pre_configure_phase:**  
 
 ```
   task  pre_configure_phase(uvm_phase phase);
@@ -51,7 +51,7 @@ It process activities that are required to be done immediately after reset.
    
   endtask: pre_configure_phase
 ```
-**configure_phase**  
+**configure_phase:**  
 
 ```
   task  configure_phase(uvm_phase phase);
@@ -60,7 +60,7 @@ It process activities that are required to be done immediately after reset.
 
   endtask: configure_phase
 ```
-**post_configure_phase**  
+**post_configure_phase:**  
 
 ```
   task  post_configure_phase(uvm_phase phase);
@@ -70,7 +70,7 @@ It process activities that are required to be done immediately after reset.
   endtask: post_configure_phase
 
 ```
-**pre_main_phase**  
+**pre_main_phase:**  
 
 ```
 task  pre_main_phase(uvm_phase phase);
@@ -80,7 +80,7 @@ task  pre_main_phase(uvm_phase phase);
   endtask: pre_main_phase
  
 ```
-**main_phase**  
+**main_phase:**  
 
 ```
   task main_phase(uvm_phase phase);
@@ -89,7 +89,7 @@ task  pre_main_phase(uvm_phase phase);
 
   endtask: main_phase
 ```
-**post_main_phase**  
+**post_main_phase:**  
 
 ``` 
   task post_main_phase(uvm_phase phase);
@@ -98,7 +98,7 @@ task  pre_main_phase(uvm_phase phase);
 
   endtask: post_main_phase
 ```
-**pre_shutdown_phase**  
+**pre_shutdown_phase:**  
 
 ```
 task  pre_shut_down_phase(uvm_phase phase);
@@ -107,7 +107,7 @@ task  pre_shut_down_phase(uvm_phase phase);
 
   endtask: pre_shut_down_phase
 ```
-**shutdown_phase**  
+**shutdown_phase:**  
 
 ```
    task  shut_down_phase(uvm_phase phase);
@@ -116,9 +116,9 @@ task  pre_shut_down_phase(uvm_phase phase);
 
    endtask: shut_down_phase
 ```
-**post_shutdown_phase**   
+**post_shutdown_phase:**   
 
-It performs any final activities before exiting the active simulation phases. At the end of the post_shutdown phase, the execution process starts the cleanup phases.
+It performs any final activities before exiting the active simulation phases. At the end of the post_shutdown phase, the execution process starts the cleanup phase.
 
 ```
    task  Post_shut_down_phase(uvm_phase phase);
