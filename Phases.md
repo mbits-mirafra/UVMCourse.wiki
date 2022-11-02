@@ -41,47 +41,85 @@ Run-phase is the phase that attains after the start of simulation and this is wh
 **pre_configure_phase**  
 
 ```
-
+  task  pre_configure_phase(uvm_phase phase);
+   
+    `uvm_info(get_full_name(), {" Inside pre_configure__phase ", get_full_name()}, UVM_LOW);
+   
+  endtask: pre_configure_phase
 ```
 **configure_phase**  
 
 ```
+  task  configure_phase(uvm_phase phase);
 
+    `uvm_info(get_full_name(), {" Inside configure__phase ", get_full_name()}, UVM_LOW);
+
+  endtask: configure_phase
 ```
 **post_configure_phase**  
 
 ```
+  task  post_configure_phase(uvm_phase phase);
+   
+    `uvm_info(get_full_name(), {" Inside Post_configure__phase ", get_full_name()}, UVM_LOW);
+
+  endtask: post_configure_phase
 
 ```
 **pre_main_phase**  
 
 ```
+task  pre_main_phase(uvm_phase phase);
+   
+    `uvm_info(get_full_name(), {" Inside Pre_main__phase ", get_full_name()}, UVM_LOW);
 
+  endtask: pre_main_phase
+ 
 ```
 **main_phase**  
 
 ```
+  task main_phase(uvm_phase phase);
+   
+    `uvm_info(get_full_name(), {" Inside main__phase ", get_full_name()}, UVM_LOW);
 
+  endtask: main_phase
 ```
 **post_main_phase**  
 
-```
+``` 
+  task post_main_phase(uvm_phase phase);
+   
+    `uvm_info(get_full_name(), {" Inside Post_main__phase ", get_full_name()}, UVM_LOW);
 
+  endtask: post_main_phase
 ```
 **pre_shutdown_phase**  
 
 ```
+task  pre_shut_down_phase(uvm_phase phase);
+   
+    `uvm_info(get_full_name(), {" Inside Pre_shutdown_phase ", get_full_name()}, UVM_LOW);
 
+  endtask: pre_shut_down_phase
 ```
 **shutdown_phase**  
 
 ```
+   task  shut_down_phase(uvm_phase phase);
+   
+    `uvm_info(get_full_name(), {" Inside shutdown_phase ", get_full_name()}, UVM_LOW);
 
+   endtask: shut_down_phase
 ```
 **post_shutdown_phase**   
 
 ```
+   task  Post_shut_down_phase(uvm_phase phase);
+   
+    `uvm_info(get_full_name(), {" Inside shutdown_phase ", get_full_name()}, UVM_LOW);
 
+   endtask: Post_shut_down_phase
 ```
 
 **GitHub Code link:**   
