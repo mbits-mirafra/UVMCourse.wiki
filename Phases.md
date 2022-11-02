@@ -11,7 +11,7 @@ Run-phase is the phase that attains after the start of simulation and this is wh
 
 **pre_reset_phase:**  
 
-It takes care of activities to be processed before reset.  
+>It takes care of activities to be processed before reset.  
 
 ```
   task pre_reset_phase(uvm_phase phase);
@@ -33,7 +33,7 @@ It takes care of activities to be processed before reset.
 
 **post_reset_phase:**  
 
-It process activities that are required to be done immediately after reset.
+>It process activities that are required to be done immediately after reset.
 
 ```
  task  post_reset_phase(uvm_phase phase);
@@ -53,7 +53,7 @@ It process activities that are required to be done immediately after reset.
 ```
 **configure_phase:**  
 
-It is used to program the design and keep it ready for the test cases to be tested on.
+>It is used to program the design and keep it ready for the test cases to be tested on.
 
 ```
   task  configure_phase(uvm_phase phase);
@@ -84,7 +84,7 @@ task  pre_main_phase(uvm_phase phase);
 ```
 **main_phase:**  
 
-Here, the stimulus specified by the test case is generated and applied to the design. It completes when either all stimulus is exhausted or a timeout occurs.
+>Here, the stimulus specified by the test case is generated and applied to the design. It completes when either all stimulus is exhausted or a timeout occurs.
 
 ```
   task main_phase(uvm_phase phase);
@@ -122,7 +122,7 @@ task  pre_shut_down_phase(uvm_phase phase);
 ```
 **post_shutdown_phase:**   
 
-It performs any final activities before exiting the active simulation phases. At the end of the post_shutdown phase, the execution process starts the cleanup phase.
+>It performs any final activities before exiting the active simulation phases. At the end of the post_shutdown phase, the execution process starts the cleanup phase.
 
 ```
    task  Post_shut_down_phase(uvm_phase phase);
