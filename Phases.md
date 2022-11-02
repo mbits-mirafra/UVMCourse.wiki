@@ -74,6 +74,8 @@ Run-phase is the phase that attains after the start of simulation and this is wh
 ```
 **pre_main_phase:**  
 
+>It ensures if all required components are ready to start generating stimulus so that it can be applied on the design under test.
+
 ```
 task  pre_main_phase(uvm_phase phase);
    
@@ -84,7 +86,7 @@ task  pre_main_phase(uvm_phase phase);
 ```
 **main_phase:**  
 
->Here, the stimulus specified by the test case is generated and applied to the design. It completes when either all stimulus is exhausted or a timeout occurs.
+>Here, the stimulus specified by the test case is generated and applied on the design. It completes when either all stimulus is exhausted or a timeout occurs.
 
 ```
   task main_phase(uvm_phase phase);
