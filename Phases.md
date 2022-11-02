@@ -26,6 +26,7 @@ Run-phase is the phase that attains after the start of simulation and this is wh
 
 
 **code snippet**  
+```
 `include "uvm_macros.svh"
 import uvm_pkg::*;
 
@@ -173,3 +174,4 @@ module black_sqad();
   end
 
 endmodule
+```
