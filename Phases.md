@@ -114,6 +114,8 @@ task  pre_shut_down_phase(uvm_phase phase);
 ```
 **post_shutdown_phase**   
 
+It performs any final activities before exiting the active simulation phases. At the end of the post_shutdown phase, the execution process starts the cleanup phases.
+
 ```
    task  Post_shut_down_phase(uvm_phase phase);
    
