@@ -122,4 +122,5 @@ task  pre_shut_down_phase(uvm_phase phase);
    endtask: Post_shut_down_phase
 ```
 
-**GitHub Code link:**   
+**GitHub Code link:**   https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/phases/run_phases/run_phases.sv
+**Github log file:** https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/phases/run_phases/run_phases.log
