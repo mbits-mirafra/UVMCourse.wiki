@@ -11,6 +11,8 @@ Run-phase is the phase that attains after the start of simulation and this is wh
 
 **pre_reset_phase**  
 
+It takes care of activities to be processed before reset  
+
 ```
   task pre_reset_phase(uvm_phase phase);
    
@@ -30,6 +32,8 @@ Run-phase is the phase that attains after the start of simulation and this is wh
 ```
 
 **post_reset_phase**  
+
+It process activities that are required to be done immediately after reset.
 
 ```
  task  post_reset_phase(uvm_phase phase);
