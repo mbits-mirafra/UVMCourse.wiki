@@ -116,7 +116,7 @@ task  pre_shut_down_phase(uvm_phase phase);
   endtask: pre_shut_down_phase
 ```
 **shutdown_phase:**  
-
+>This process drains out the resultant data which is propagated in main phase and also executes the any time-consuming sequences that read status registers.
 ```
    task  shut_down_phase(uvm_phase phase);
    
