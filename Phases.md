@@ -146,7 +146,7 @@ task  pre_shut_down_phase(uvm_phase phase);
 
 2.We can also write a task _run_phase_ instead of writing all the methods mentioned above. In that case, all the pre-defined methods are called by default and executed in the background.
 
-3.even if we write these tasks(sub_phases) randomly,automatically it will runs in the order as mentiond above.
+3.Even if we write these tasks(sub_phases) randomly,automatically it will runs in the order as mentiond above.
 
 4.However all of the sub-phses execute in serial order,we would not use the run_phase together with sub_phases.
 
