@@ -107,7 +107,7 @@ task  pre_main_phase(uvm_phase phase);
   endtask: post_main_phase
 ```
 **pre_shutdown_phase:**  
->This phase is acts like a buffer(filter) to apply any stimulus before the shutdown phase starts.
+>This phase is acts like a buffer to apply any stimulus before the shutdown phase starts.
 ```
 task  pre_shut_down_phase(uvm_phase phase);
    
