@@ -140,5 +140,13 @@ task  pre_shut_down_phase(uvm_phase phase);
 
 **GitHub log file:** https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/phases/run_phases/run_phases.log  
  
->**Note:** We can also write a task _run_phase_ instead of writing all the methods mentioned above. In that case, all the pre-defined methods are called by default and executed in the background. 
+>**Note:** We can also write a task _run_phase_ instead of writing all the methods mentioned above. In that case, all the pre-defined methods are called by default and executed in the background.
+>**Points to be Remembered**:
+1.UVM_phases are derived from the uvm_phase class
+
+2.even if we write these tasks(sub_phases) randomly,automatically it will runs in the order as mentiond above.
+
+3.However all of the sub-phses execute in serial order,we would not use the run_phase together with sub_phases.
+
+3.The uvm_phase checks if any objections are raised by the components. The phase_done is the uvm_objection object that the uvm_phase keeps track of the number of objections with. When we called phase.raise_objection() from inside the run_phase of the jelly_bean_test class, phase_done.raise_objection() is called in the uvm_phase under the hood. 
  
