@@ -65,7 +65,7 @@ Run-phase is the phase that attains after the start of simulation and this is wh
   endtask: configure_phase
 ```
 **post_configure_phase:**  
-This process is used to program the DUT and any memories in the testbench to keep it ready for the start of the test case.
+>This process is used to program the DUT and any memories in the testbench to keep it ready for the start of the test case.
 ```
   task  post_configure_phase(uvm_phase phase);
    
