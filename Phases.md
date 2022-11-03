@@ -401,7 +401,8 @@ task  pre_shut_down_phase(uvm_phase phase);
 ```
 **Output**  
 
-![run-phase](https://user-images.githubusercontent.com/110509375/199655871-ff136835-4c2a-416b-bc31-287ef71f65b3.png)
+![run-phase-output](https://user-images.githubusercontent.com/110509375/199656310-285c28e3-4229-47fd-a578-57b91fed6445.png)
+
 
 **GitHub Code link:**   https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/phases/run_phases/run_phases.sv  
 
