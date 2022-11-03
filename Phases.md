@@ -98,7 +98,7 @@ task  pre_main_phase(uvm_phase phase);
   endtask: main_phase
 ```
 **post_main_phase:**  
-
+>This process is used to take care of any finalization of the main phase
 ``` 
   task post_main_phase(uvm_phase phase);
    
