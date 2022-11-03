@@ -1,4 +1,4 @@
-# uvm_phase  
+# 1. uvm_phase  
 
 This is a base_class defines everything about a phase: behavior, state, and context.  
 To define behavior, it is extended by UVM or the user to create singleton objects which capture the definition of what the phase does and how it does it. These are then cloned to produce multiple nodes which are hooked up in a graph structure to provide context: which phases follow which, and to hold the state of the phase throughout its lifetime.  
@@ -267,7 +267,7 @@ endmodule
 
 **Github log file link**: https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/phases/connect_phase/uvm_connect_phase.log
 
-# Run-phase  
+# 2. Run-phase  
 
 Run-phase is the phase that attains after the start of simulation and this is where it actually consumes time since there are tasks involved as mentioned below.
 
@@ -422,7 +422,7 @@ task  pre_shut_down_phase(uvm_phase phase);
 
 
 
-# Clean up phase 
+# 3. Clean up phase 
 
 The clean-up phases are used to collect information from functional coverage monitors and scoreboards to see whether the coverage goal has been reached or the test case has passed. All the results are collected and reported in this phase, like for example the number of error’s during the simulation can be  reported. The cleanup phases will start once the run phases are completed. They are implemented as functions and work from the bottom to the top of the component hierarchy.  
 
