@@ -288,7 +288,7 @@ Run-phase is the phase that attains after the start of simulation and this is wh
 ```
 
 ## reset_phase:  
-
+>This is used to generate a reset and put an interface into its default state.
 ```
  task reset_phase(uvm_phase phase);
 
@@ -412,7 +412,7 @@ task  pre_shut_down_phase(uvm_phase phase);
 
 3.Even if we write these tasks(sub_phases) randomly,automatically it will runs in the order as mentiond above.
 
-4.However all of the sub-phses execute in serial order,we would not use the run_phase together with sub_phases.
+4.However all of the sub-phases execute in serial order,we would not use the run_phase together with sub_phases.
 
 5.The uvm_phase checks if any objections are raised by the components. The phase_done is the uvm_objection object that the uvm_phase keeps track of the number of objections with. When we called phase.raise_objection() from inside the run_phase of the perticular class, phase_done.raise_objection() is called in the uvm_phase under the hood. 
  
