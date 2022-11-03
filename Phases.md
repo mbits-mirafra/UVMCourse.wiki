@@ -11,7 +11,7 @@ Run-phase is the phase that attains after the start of simulation and this is wh
 
 >Note: The codes written below are just for the purpose of understanding if the pre-defined methods can be overwritten and are executed automatically by _run_test_. 
 
-**pre_reset_phase:**  
+## pre_reset_phase:  
 
 >It takes care of activities to be processed before reset.  
 
@@ -23,7 +23,7 @@ Run-phase is the phase that attains after the start of simulation and this is wh
   endtask:pre_reset_phase  
 ```
 
-**reset_phase:**  
+## reset_phase:  
 
 ```
  task reset_phase(uvm_phase phase);
@@ -33,7 +33,7 @@ Run-phase is the phase that attains after the start of simulation and this is wh
   endtask:reset_phase
 ```
 
-**post_reset_phase:**  
+## post_reset_phase:  
 
 >It process activities that are required to be done immediately after reset.
 
@@ -44,7 +44,7 @@ Run-phase is the phase that attains after the start of simulation and this is wh
    
   endtask: post_reset_phase
 ```
-**pre_configure_phase:**  
+## pre_configure_phase:  
 >This process is used after the reset is completed, this phase is used to prepare DUT for configuration programming.
 ``` 
  task  pre_configure_phase(uvm_phase phase);
@@ -53,7 +53,7 @@ Run-phase is the phase that attains after the start of simulation and this is wh
    
   endtask: pre_configure_phase
 ```
-**configure_phase:**  
+## configure_phase: 
 
 >It is used to program the design and keep it ready for the test cases to be tested on.
 
@@ -64,7 +64,7 @@ Run-phase is the phase that attains after the start of simulation and this is wh
 
   endtask: configure_phase
 ```
-**post_configure_phase:**  
+## post_configure_phase: 
 >This process is used to program the DUT and any memories in the testbench to keep it ready for the start of the test case.
 ```
   task  post_configure_phase(uvm_phase phase);
@@ -74,7 +74,7 @@ Run-phase is the phase that attains after the start of simulation and this is wh
   endtask: post_configure_phase
 
 ```
-**pre_main_phase:**  
+## pre_main_phase:  
 
 >It ensures if all required components are ready to start generating stimulus so that it can be applied on the design under test.
 
@@ -86,7 +86,7 @@ task  pre_main_phase(uvm_phase phase);
   endtask: pre_main_phase
  
 ```
-**main_phase:**  
+## main_phase:  
 
 >Here, the stimulus specified by the test case is generated and applied on the design. It completes when either all stimulus is exhausted or a timeout occurs.
 
@@ -97,7 +97,7 @@ task  pre_main_phase(uvm_phase phase);
 
   endtask: main_phase
 ```
-**post_main_phase:**  
+## post_main_phase: 
 >This process is used to take care of any finalization of the main phase
 ``` 
   task post_main_phase(uvm_phase phase);
@@ -106,7 +106,7 @@ task  pre_main_phase(uvm_phase phase);
 
   endtask: post_main_phase
 ```
-**pre_shutdown_phase:**  
+## pre_shutdown_phase:  
 >This phase is acts like a buffer to apply any stimulus before the shutdown phase starts.
 ```
 task  pre_shut_down_phase(uvm_phase phase);
@@ -115,7 +115,7 @@ task  pre_shut_down_phase(uvm_phase phase);
 
   endtask: pre_shut_down_phase
 ```
-**shutdown_phase:**  
+## shutdown_phase:
 >This process drains out the resultant data which is propagated in main phase and also executes the any time-consuming sequences that read status registers.
 ```
    task  shut_down_phase(uvm_phase phase);
@@ -124,7 +124,7 @@ task  pre_shut_down_phase(uvm_phase phase);
 
    endtask: shut_down_phase
 ```
-**post_shutdown_phase:**   
+## post_shutdown_phase:   
 
 >It performs any final activities before exiting the active simulation phases. At the end of the post_shutdown phase, the execution process starts the cleanup phase.
 
@@ -141,6 +141,7 @@ task  pre_shut_down_phase(uvm_phase phase);
 **GitHub log file:** https://github.com/muneeb-mbytes/UVM_Course/blob/b7_Team_BJT/phases/run_phases/run_phases.log  
  
 >**Note:** We can also write a task _run_phase_ instead of writing all the methods mentioned above. In that case, all the pre-defined methods are called by default and executed in the background.
+
 >**Points to be Remembered**:
 1.UVM_phases are derived from the uvm_phase class
 
