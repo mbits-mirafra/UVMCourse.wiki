@@ -735,6 +735,7 @@ Below figure shows the output of uvm_comparer.
 
                                  Figure.1.Output of uvm_comparer
 
+**Explanation:** Here in the output objects are compared and it's mismatch is there so it will give output message as shown in the output and result variable is set equal to two and for integer compare we pass argument as 2,4 and string also "team" and "kachori" is not equal so result variable is increament to 4 as shown in output. but whenever matching is there in the code it will not increament the result variable as well as not displaying the mismatch message on to the output console.
 
 **Github lab link:**  
 
