@@ -457,9 +457,13 @@ This provides a specialization of generic uvm_pool #(KEY,T) class for an associa
 
 ![image](https://user-images.githubusercontent.com/110484152/200477430-597cbac0-9f0f-4739-a36a-5b8614294baf.png)  
 
-                                             Fig 1: UVM_object_string_pool  
+                                             Fig 1: UVM_object_string_pool    
 
- 
+
+**class declaration**  
+
+class uvm_object_string_pool #(type T  = uvm_object) extends uvm_pool #(string,T)
+
 **UVM_OBJECT_STRING_POOL #(T)  Methods**
 
 ![string pool ss](https://user-images.githubusercontent.com/110484152/200131836-760ce51a-47a6-4b0e-b464-3aa1a4c4b9c2.png)    
