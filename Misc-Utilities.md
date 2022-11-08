@@ -314,7 +314,7 @@ Method | Function | Description
 **first** | virtual function int first (ref KEY key) | Returns the key of the first item in the pool via ref argument
 **last** | virtual function int last (ref KEY key) | Returns key of the last item in the pool via ref argument
 **next** | virtual function int next (ref KEY key) | Returns key of the next item in the pool via ref argument
-**prev** | virtual function int prev (ref KEY key) | Removes key of the previous item in the pool via ref argument
+**prev** | virtual function int prev (ref KEY key) | Returns key of the previous item in the pool via ref argument
 
                                Tabular column.1. uvm_pool methods
 
