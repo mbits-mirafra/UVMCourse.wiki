@@ -13,15 +13,15 @@ There are several common methods of the uvm_resource_db class that allow you to 
 
 |**Sr. No.**|**Method**|**Description**|
 |------------|----------|----------------|
-|1.|get_by_type| Get a resource by type.  |
-|2.|get_by_name|Imports a resource by name.|
-|3.|set|Create a new resource, write a val to it, and set it into the database using name and scope as the lookup parameters.|
-|4.|set_default|add a new item into the resources database.|
-|5.|set_anonymous|Create a new resource, write a val to it, and set it into the database.|  
-|6.|read_by_type|Read a value by type.|
-|7.|read_by_name|locate a resource by name and scope and read its value.|
-|8.|write_by_name|write a val into the resources database.|
-|9.|write_by_type|write a val into the resources database.|
+|1.|[get_by_type](https://github.com/muneeb-mbytes/UVM_Course/wiki/Database#1get_by_type)| Get a resource by type.  |
+|2.|[get_by_name](https://github.com/muneeb-mbytes/UVM_Course/wiki/Database#2get_by_name)|Imports a resource by name.|
+|3.|[set](https://github.com/muneeb-mbytes/UVM_Course/wiki/Database#3set)|Create a new resource, write a val to it, and set it into the database using name and scope as the lookup parameters.|
+|4.|[set_default](https://github.com/muneeb-mbytes/UVM_Course/wiki/Database#4set_default)|add a new item into the resources database.|
+|5.|[set_anonymous](https://github.com/muneeb-mbytes/UVM_Course/wiki/Database#5set_anonymous)|Create a new resource, write a val to it, and set it into the database.|  
+|6.|[read_by_type](https://github.com/muneeb-mbytes/UVM_Course/wiki/Database#6-read_by_type)|Read a value by type.|
+|7.|[read_by_name](https://github.com/muneeb-mbytes/UVM_Course/wiki/Database#7-read_by_name)|locate a resource by name and scope and read its value.|
+|8.|[write_by_name](https://github.com/muneeb-mbytes/UVM_Course/wiki/Database#8write_by_name)|write a val into the resources database.|
+|9.|[write_by_type](https://github.com/muneeb-mbytes/UVM_Course/wiki/Database#9write_by_type)|write a val into the resources database.|
 
 
 ## Methods:  
