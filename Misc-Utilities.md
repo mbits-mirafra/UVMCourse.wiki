@@ -456,7 +456,7 @@ Events are static objects useful for synchronization between the process. Event 
 
 This provides a specialization of generic uvm_pool #(KEY,T) class for an associative array of uvm_object based objects indexed by string. Specialization of uvm_object_string_pool class includes  uvm_event_pool. The uvm_event_pool means that uvm_object_string_pool storing uvm_event.   
 
-![image](https://user-images.githubusercontent.com/110484152/200477430-597cbac0-9f0f-4739-a36a-5b8614294baf.png)  
+![image](https://user-images.githubusercontent.com/110484152/200757872-0646d9e7-c544-4824-8e72-64a1fcb0ed6f.png)
 
                                              Figure.6: UVM_object_string_pool    
 
