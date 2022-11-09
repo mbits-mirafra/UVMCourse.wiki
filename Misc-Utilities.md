@@ -816,7 +816,7 @@ Method | Description
 
 Below figure shows the output of uvm_comparer.  
 
-![image](https://user-images.githubusercontent.com/110448382/200769557-3e9eb2a1-4962-48aa-960b-9badac04a429.png)
+![comparer](https://user-images.githubusercontent.com/110448382/200769932-6dc9a57b-d726-4711-b895-6512cb9e9fd4.png)
 
                                  Figure.9.Output of uvm_comparer
 
