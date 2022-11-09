@@ -452,7 +452,7 @@ Events are static objects useful for synchronization between the process. Event 
 
        event_name.wait_trigger(); // Waiting for event trigger    
 
-# UVM_OBJECT_STRING_POOL #(T)  
+# UVM_Object_string_pool #(T)  
 
 This provides a specialization of generic uvm_pool #(KEY,T) class for an associative array of uvm_object based objects indexed by string. Specialization of uvm_object_string_pool class includes  uvm_event_pool. The uvm_event_pool means that uvm_object_string_pool storing uvm_event.   
 
@@ -465,11 +465,19 @@ This provides a specialization of generic uvm_pool #(KEY,T) class for an associa
 
 class uvm_object_string_pool #(type T  = uvm_object) extends uvm_pool #(string,T)
 
-**UVM_OBJECT_STRING_POOL #(T)  Methods**
+**UVM_OBJECT_STRING_POOL #(T) Methods**
 
-![string pool ss](https://user-images.githubusercontent.com/110484152/200131836-760ce51a-47a6-4b0e-b464-3aa1a4c4b9c2.png)    
+sr. no. |**Methods**         |**Description**|  
+|:--|:----------------------------------- | :-------------| 
+|1.| function new ( string name = “”)    | Creates pool for the given name |      
+|2.| static function T get_global (KEY key)     |Returns the specified item instance from the global item pool|   
+|3.| static function this_type get_global_pool () | Returns the singleton global pool for the item of type T.y|  
+|4.| virtual function string get_type_name()   | Returns type name of this object|  
+|5.| virtual function T get (KEY key)  |Returns the object item for the given string key. If no item exists by that key, it creates a new item and returns the same for that key.|    
+|6.| virtual function void delete ( KEY key)   | Removes the item from the pool for the given key.|   
 
-                                           Figure.7: uvm_object_string_pool methods    
+   
+                                           Table.7: uvm_object_string_pool methods    
 
 The uvm_event_pool is the specialization example of the uvm_object_string_pool. The uvm_event_pool maintains a pool of uvm_events that helps to share the uvm_event handle across various testbench components.  uvm_event_pool is a pool that stores the uvm_events. uvm_event is used to synchronize the two processes. If the processes to trigger and wait for a trigger of an event are running in different components then it is required to share the event handle across the components. The uvm_event class makes it easy by providing uvm_event_pool.     
 
