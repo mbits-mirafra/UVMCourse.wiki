@@ -21,3 +21,9 @@
   * [UVM_severity](https://github.com/muneeb-mbytes/UVM_Course/wiki/03.Reporting#1uvm_severity)
   * [UVM_Verbosity](https://github.com/muneeb-mbytes/UVM_Course/wiki/03.Reporting#2uvm_verbosity)
   * [UVM_action](https://github.com/muneeb-mbytes/UVM_Course/wiki/03.Reporting#3-uvm_action)
+
+* [04.UVM_Factory Method](https://github.com/muneeb-mbytes/UVM_Course/wiki/04.UVM_Factory--Method)
+  * [Factory registration](https://github.com/muneeb-mbytes/UVM_Course/wiki/04.UVM_Factory--Method#1-factory-registration)
+  * [Default constructor new()](https://github.com/muneeb-mbytes/UVM_Course/wiki/04.UVM_Factory--Method#2-default-constructor-new)
+  * [Component and object creation](https://github.com/muneeb-mbytes/UVM_Course/wiki/04.UVM_Factory--Method#3-component-and-object-creation)
+  * [Factory Override](https://github.com/muneeb-mbytes/UVM_Course/wiki/04.UVM_Factory--Method#4-factory-override)
