@@ -16,3 +16,8 @@
   * [UVM_sequence](https://github.com/muneeb-mbytes/UVM_Course/wiki/02.Basics#uvm_sequence)
   * [UVM Utility & field macros](https://github.com/muneeb-mbytes/UVM_Course/wiki/02.Basics#2-uvm-utility--field-macros)
   * [UVM Object](https://github.com/muneeb-mbytes/UVM_Course/wiki/02.Basics#3-uvm-object)
+
+* [03.Reporting](https://github.com/muneeb-mbytes/UVM_Course/wiki/03.Reporting)
+  * [UVM_severity](https://github.com/muneeb-mbytes/UVM_Course/wiki/03.Reporting#1uvm_severity)
+  * [UVM_Verbosity](https://github.com/muneeb-mbytes/UVM_Course/wiki/03.Reporting#2uvm_verbosity)
+  * [UVM_action](https://github.com/muneeb-mbytes/UVM_Course/wiki/03.Reporting#3-uvm_action)
