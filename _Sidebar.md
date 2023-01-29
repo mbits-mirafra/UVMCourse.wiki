@@ -37,3 +37,11 @@
   * [UVM Sequence Library](https://github.com/muneeb-mbytes/UVM_Course/wiki/05.-UVM-Stimulus-Generation#6-uvm-sequence-library)
   * [UVM Sequence Arbitration](https://github.com/muneeb-mbytes/UVM_Course/wiki/05.-UVM-Stimulus-Generation#7-uvm-sequence-arbitration)
 
+* [06. Driver Sequence handshake](https://github.com/muneeb-mbytes/UVM_Course/wiki/06.-Driver-Sequence-handshake)
+ 
+* [07. Phases](https://github.com/muneeb-mbytes/UVM_Course/wiki/07.-Phases)
+
+* [08.Database](https://github.com/muneeb-mbytes/UVM_Course/wiki/08.Database)
+  * [UVM Resource Database](https://github.com/muneeb-mbytes/UVM_Course/wiki/08.Database#uvm-resource-database)
+  * [UVM Configuration Database](https://github.com/muneeb-mbytes/UVM_Course/wiki/08.Database#uvm-configuration-database)
+
