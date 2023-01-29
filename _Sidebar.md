@@ -59,3 +59,9 @@
   * [TLM Sockets](https://github.com/muneeb-mbytes/UVM_Course/wiki/09.-UVM-TLM#tlm-sockets)
   * [TLM decl macros](https://github.com/muneeb-mbytes/UVM_Course/wiki/09.-UVM-TLM#tlm-decl-macros)
 
+* [10. Misc Utilities](https://github.com/muneeb-mbytes/UVM_Course/wiki/10.-Misc-Utilities)
+  * [HDL access routines](https://github.com/muneeb-mbytes/UVM_Course/wiki/10.-Misc-Utilities#hdl-access-routines)
+  * [UVM Pool](https://github.com/muneeb-mbytes/UVM_Course/wiki/10.-Misc-Utilities#uvm-pool)
+  * [uvm_event](https://github.com/muneeb-mbytes/UVM_Course/wiki/10.-Misc-Utilities#uvm_event)
+  * [uvm_comparer](https://github.com/muneeb-mbytes/UVM_Course/wiki/10.-Misc-Utilities#uvm_comparer)
+
