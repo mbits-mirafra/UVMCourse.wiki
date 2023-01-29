@@ -45,8 +45,8 @@
   * [UVM Resource Database](https://github.com/muneeb-mbytes/UVM_Course/wiki/08.Database#uvm-resource-database)
   * [UVM Configuration Database](https://github.com/muneeb-mbytes/UVM_Course/wiki/08.Database#uvm-configuration-database)
 
-* [09. UVM TLM](https://github.com/muneeb-mbytes/UVM_Course/wiki/09.-UVM-TLM)
-  * [TLM put operation)(https://github.com/muneeb-mbytes/UVM_Course/wiki/09.-UVM-TLM#tlm-put-operation)
+* [09.UVM TLM](https://github.com/muneeb-mbytes/UVM_Course/wiki/09.-UVM-TLM)
+  * [TLM put operation](https://github.com/muneeb-mbytes/UVM_Course/wiki/09.-UVM-TLM#tlm-put-operation)
   * [TLM Nonblocking put port](https://github.com/muneeb-mbytes/UVM_Course/wiki/09.-UVM-TLM#tlm-nonblocking-put-port)
   * [UVM TLM Port to Export to Imp](https://github.com/muneeb-mbytes/UVM_Course/wiki/09.-UVM-TLM#uvm-tlm-port-to-export-to-imp)
   * [Port to Port to Imp](https://github.com/muneeb-mbytes/UVM_Course/wiki/09.-UVM-TLM#2port-to-port-to-imp)
@@ -57,5 +57,5 @@
   * [UVM TLM EXAMPLE](https://github.com/muneeb-mbytes/UVM_Course/wiki/09.-UVM-TLM#uvm-tlm-example)
   * [TLM Analysis port](https://github.com/muneeb-mbytes/UVM_Course/wiki/09.-UVM-TLM#tlm-analysis-port)
   * [TLM Sockets](https://github.com/muneeb-mbytes/UVM_Course/wiki/09.-UVM-TLM#tlm-sockets)
-  * [TLM decl macros]https://github.com/muneeb-mbytes/UVM_Course/wiki/09.-UVM-TLM#tlm-decl-macros)
+  * [TLM decl macros](https://github.com/muneeb-mbytes/UVM_Course/wiki/09.-UVM-TLM#tlm-decl-macros)
 
